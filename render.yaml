@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: suiyu-liangyuan
+    runtime: static
+    plan: free
+    region: singapore
+    buildCommand: ""
+    staticPublishPath: .
