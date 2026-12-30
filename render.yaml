@@ -3,6 +3,5 @@ services:
     name: suiyu-liangyuan
     runtime: static
     plan: free
-    region: singapore
     buildCommand: ""
     staticPublishPath: .
